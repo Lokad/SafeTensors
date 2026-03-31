@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Lokad.SafeTensors.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Lokad.SafeTensors.Tests.csproj" />
+  </Folder>
+</Solution>
